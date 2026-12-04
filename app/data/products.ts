@@ -4,8 +4,8 @@ export interface Product {
   tagline: string;
   price: number;
   category: "Sneakers" | "Audio" | "Wearables" | "Gadgets";
-  emoji: string;
   accent: string;
+  image: string;
   description: string;
   specs: string[];
 }
@@ -17,8 +17,8 @@ export const products: Product[] = [
     tagline: "Everyday running sneakers built for long miles.",
     price: 129,
     category: "Sneakers",
-    emoji: "👟",
     accent: "#dce5ff",
+    image: "/products/wave-runner.svg",
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
@@ -29,8 +29,8 @@ export const products: Product[] = [
     tagline: "Wireless earbuds with deep, clean bass.",
     price: 89,
     category: "Audio",
-    emoji: "🎧",
     accent: "#eadfff",
+    image: "/products/pulse-buds.svg",
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",
     specs: ["Active noise cancel", "8h battery", "USB-C case", "IPX4 sweatproof"],
@@ -41,8 +41,8 @@ export const products: Product[] = [
     tagline: "A simple smartwatch for everyday movement.",
     price: 179,
     category: "Wearables",
-    emoji: "⌚",
     accent: "#d9f1e7",
+    image: "/products/orbit-watch.svg",
     description:
       "Track your activity, check notifications, and keep your day on schedule.",
     specs: ["Fitness tracking", "7-day battery", "Water resistant", "GPS"],
@@ -53,8 +53,8 @@ export const products: Product[] = [
     tagline: "Big sound in a small, portable package.",
     price: 59,
     category: "Audio",
-    emoji: "🔊",
     accent: "#ffe8cf",
+    image: "/products/spark-speaker.svg",
     description:
       "A pocket-sized Bluetooth speaker made for music at home or on the go.",
     specs: ["Bluetooth 5", "12h battery", "USB-C charging", "Splash resistant"],
@@ -65,8 +65,8 @@ export const products: Product[] = [
     tagline: "A lightweight bag for commutes and day hikes.",
     price: 74,
     category: "Gadgets",
-    emoji: "🎒",
     accent: "#e5e8d5",
+    image: "/products/trail-pack.svg",
     description:
       "A durable everyday backpack with room for your essentials and a laptop.",
     specs: ["20L capacity", "Laptop sleeve", "Water-resistant fabric", "Padded straps"],
@@ -77,8 +77,8 @@ export const products: Product[] = [
     tagline: "Keep your drink cold from the first mile to the last.",
     price: 32,
     category: "Gadgets",
-    emoji: "🧴",
     accent: "#d9eef2",
+    image: "/products/glide-bottle.svg",
     description:
       "A reusable insulated bottle with a leakproof lid and easy-carry loop.",
     specs: ["750ml capacity", "Double-wall steel", "Leakproof lid", "Dishwasher safe"],

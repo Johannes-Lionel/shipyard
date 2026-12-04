@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="345" viewBox="0 0 460 345" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="0" x2="440" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3ECFF"/>
+      <stop offset="1" stop-color="#DDCCFA"/>
+    </linearGradient>
+    <linearGradient id="case" x1="150" y1="164" x2="313" y2="253" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E8E2F4"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="345" rx="28" fill="url(#bg)"/>
+  <ellipse cx="231" cy="275" rx="102" ry="13" fill="#9075BF" fill-opacity=".2"/>
+  <path d="M168 194c0-17 14-31 31-31h62c17 0 31 14 31 31v34c0 18-14 32-32 32h-60c-18 0-32-14-32-32v-34Z" fill="url(#case)" stroke="#9887B7" stroke-width="4"/>
+  <path d="M168 206h124" stroke="#C1B5D4" stroke-width="4"/>
+  <path d="M205 221a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z" fill="#AA97CF"/>
+  <path d="M183 78c0-12 10-22 22-22s22 10 22 22v31c0 10-5 19-13 24l-8 6v26h-19v-29c0-8 4-16 11-21l8-6V78c0-1-1-2-2-2s-2 1-2 2v14h-19V78Zm75 0c0-12 10-22 22-22s22 10 22 22v31c0 10-5 19-13 24l-8 6v26h-19v-29c0-8 4-16 11-21l8-6V78c0-1-1-2-2-2s-2 1-2 2v14h-19V78Z" fill="#FFF" stroke="#9D8BBB" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M193 91h19m57 0h19" stroke="#C9BCE1" stroke-width="4" stroke-linecap="round"/>
+</svg>

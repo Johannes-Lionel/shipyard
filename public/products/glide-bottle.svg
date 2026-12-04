@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="345" viewBox="0 0 460 345" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="0" x2="440" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECF8FA"/>
+      <stop offset="1" stop-color="#CDE9EE"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="181" y1="83" x2="286" y2="276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#76C9D0"/>
+      <stop offset="1" stop-color="#3199A5"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="345" rx="28" fill="url(#bg)"/>
+  <ellipse cx="232" cy="286" rx="62" ry="12" fill="#367F87" fill-opacity=".18"/>
+  <path d="M196 93h72v24h-72V93Z" fill="#E8F8F8" stroke="#388F98" stroke-width="4"/>
+  <path d="M205 71c0-8 6-14 14-14h26c8 0 14 6 14 14v23h-54V71Z" fill="#418E96" stroke="#317C84" stroke-width="4"/>
+  <path d="M199 117h66c12 0 22 10 22 22v120c0 16-13 29-29 29h-52c-16 0-29-13-29-29V139c0-12 10-22 22-22Z" fill="url(#bottle)" stroke="#317C84" stroke-width="5"/>
+  <path d="M201 135h10v128h-10c-7 0-13-6-13-13V148c0-7 6-13 13-13Z" fill="#B5E4E6" fill-opacity=".65"/>
+  <path d="M219 154h36m-36 13h36" stroke="#C8F0EF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M279 80c18 1 27 12 27 27v18" stroke="#418E96" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="306" cy="128" r="6" fill="#418E96"/>
+</svg>
