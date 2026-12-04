@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="345" viewBox="0 0 460 345" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="0" x2="439" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0F1E8"/>
+      <stop offset="1" stop-color="#D9DEC9"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="148" y1="78" x2="314" y2="276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#77815B"/>
+      <stop offset="1" stop-color="#4F5D43"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="345" rx="28" fill="url(#bg)"/>
+  <ellipse cx="232" cy="286" rx="88" ry="13" fill="#4A5942" fill-opacity=".18"/>
+  <path d="M178 108c0-30 23-53 52-53s52 23 52 53v25H178v-25Z" fill="#7E8964" stroke="#4F5D43" stroke-width="5"/>
+  <path d="M157 129c0-12 10-22 22-22h106c12 0 22 10 22 22v121c0 18-14 32-32 32h-86c-18 0-32-14-32-32V129Z" fill="url(#bag)" stroke="#46543C" stroke-width="5"/>
+  <path d="M175 178c0-10 8-18 18-18h78c10 0 18 8 18 18v52c0 12-10 22-22 22h-70c-12 0-22-10-22-22v-52Z" fill="#687753" stroke="#A1A985" stroke-width="4"/>
+  <path d="M210 159v-15c0-11 9-20 20-20s20 9 20 20v15" stroke="#C4CAA9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M201 198h64m-57 14h50" stroke="#BCC29E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M159 145c-14 24-19 62-12 93m156-93c14 24 19 62 12 93" stroke="#9EA887" stroke-width="8" stroke-linecap="round"/>
+</svg>
