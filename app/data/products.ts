@@ -18,7 +18,7 @@ export const products: Product[] = [
     price: 129,
     category: "Sneakers",
     accent: "#dce5ff",
-    image: "/products/wave-runner.svg",
+    image: "/shipyard/products/wave-runner.svg",
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
@@ -30,7 +30,7 @@ export const products: Product[] = [
     price: 89,
     category: "Audio",
     accent: "#eadfff",
-    image: "/products/pulse-buds.svg",
+    image: "/shipyard/products/pulse-buds.svg",
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",
     specs: ["Active noise cancel", "8h battery", "USB-C case", "IPX4 sweatproof"],
@@ -42,7 +42,7 @@ export const products: Product[] = [
     price: 179,
     category: "Wearables",
     accent: "#d9f1e7",
-    image: "/products/orbit-watch.svg",
+    image: "/shipyard/products/orbit-watch.svg",
     description:
       "Track your activity, check notifications, and keep your day on schedule.",
     specs: ["Fitness tracking", "7-day battery", "Water resistant", "GPS"],
@@ -54,7 +54,7 @@ export const products: Product[] = [
     price: 59,
     category: "Audio",
     accent: "#ffe8cf",
-    image: "/products/spark-speaker.svg",
+    image: "/shipyard/products/spark-speaker.svg",
     description:
       "A pocket-sized Bluetooth speaker made for music at home or on the go.",
     specs: ["Bluetooth 5", "12h battery", "USB-C charging", "Splash resistant"],
@@ -66,7 +66,7 @@ export const products: Product[] = [
     price: 74,
     category: "Gadgets",
     accent: "#e5e8d5",
-    image: "/products/trail-pack.svg",
+    image: "/shipyard/products/trail-pack.svg",
     description:
       "A durable everyday backpack with room for your essentials and a laptop.",
     specs: ["20L capacity", "Laptop sleeve", "Water-resistant fabric", "Padded straps"],
@@ -78,7 +78,7 @@ export const products: Product[] = [
     price: 32,
     category: "Gadgets",
     accent: "#d9eef2",
-    image: "/products/glide-bottle.svg",
+    image: "/shipyard/products/glide-bottle.svg",
     description:
       "A reusable insulated bottle with a leakproof lid and easy-carry loop.",
     specs: ["750ml capacity", "Double-wall steel", "Leakproof lid", "Dishwasher safe"],

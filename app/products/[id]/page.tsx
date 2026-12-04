@@ -76,6 +76,7 @@ async function ProductContent({
             fill
             sizes="(max-width: 650px) 100vw, 50vw"
             className="detail-img"
+            priority
           />
         </div>
         <div className="detail-body">
